@@ -2,7 +2,6 @@
 Aplikasi manajemen keuangan untuk siswa SMK dengan platform Web dan Mobile.
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### Backend

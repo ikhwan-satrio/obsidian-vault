@@ -1,0 +1,7 @@
+- [ ] bangun pagi
+- [ ] beribadah
+- [ ] berolahraga
+- [ ] makan sehat dan bergizi
+- [ ] gemar belajar
+- [ ] bermasyarakat
+- [ ] tidur cepat
