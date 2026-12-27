@@ -45,10 +45,17 @@
             "id": "82801b2aab76697a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Welcome"
             }
           }
         ],
@@ -199,12 +206,18 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "copilot:Open Copilot Quick Chat": false
     }
   },
   "active": "82801b2aab76697a",
   "lastOpenFiles": [
+    "poetry/ide judul.md",
     "canvas.canvas",
+    "app/gibterm.md",
+    "poetry",
+    "app/myuanggwe go.canvas",
+    "app/myuanggwe go.md",
     "general-task/debt.md",
     "Untitled.md",
     "Untitled.base"

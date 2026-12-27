@@ -1,4 +1,4 @@
-# Welcome to your Vault!
+# Welcome to my Vault!
 
 This is your new space for notes and ideas. Here's a quick overview of what's inside:
 
