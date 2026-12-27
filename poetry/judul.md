@@ -1,0 +1,3 @@
+- [ ] I've been thinking 
+- [ ] other's perspective 
+- [ ] different age different wishes
