@@ -1,22 +1,27 @@
-# evaluasi eskul
+# Extracurricular Evaluation
 
-## administrasi
-Pengumpulan dokumen pada tanggal 5 awal bulan
+## Administration
+Document submission on the 5th at the start of the month.
 
-## jenis jenis surat
-- surat dispensasi
-- surat keterangan
-- surat rekomendasi
+## Types of letters
+- Dispensation letter
+- Certificate letter
+- Recommendation letter
 
-format surat dan alur di berikan sekolah, surat di berikan ke pa agung
+Letter format and workflow are provided by the school; letters are given to Mr. Agung.
 
-## alur surat
-+----------------------------------------------------------+
-|surat di ajukan eskul -> di sampaikan ke kordinator eskul |
-|di terima oleh tu -> di proses oleh tu                    |
-|di terima oleh kordinator eskul -> di terima eskul        |
-+----------------------------------------------------------+
+## Letter workflow
+```text
+Extracurricular submits letter -> forwarded to extracurricular coordinator
+Received by administration (TU) -> processed by TU
+Received by extracurricular coordinator -> received by extracurricular
+```
 
-## penulisan surat
-pembuan surat taruh di kiri
-tinggi setingkat di kanan
+## Letter writing
+- Letter creation is placed on the left.
+- Height (indentation) is set on the right.
+
+## Related
+- [[eskul]]
+- [[school]]
+- [[Welcome]]

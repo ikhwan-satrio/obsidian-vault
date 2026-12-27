@@ -1,26 +1,31 @@
-### A. Pengertian Mitigasi Bencana
-**Mitigasi Bencana** adalah serangkaian upaya untuk mengurangi risiko bencana, baik melalui pembangunan fisik maupun penyadaran kesadaran dan kemampuan menghadapi ancaman bencana.
+# Disaster Mitigation
 
-**Dua Jenis Mitigasi:**
-1.  **Mitigasi Struktural:** Upaya pengurangan risiko melalui pembangunan fisik.
-    *   *Contoh:* Pembangunan tanggul banjir, rumah tahan gempa, shelter tsunami, dan sistem peringatan dini (sirine/eWS).
-2.  **Mitigasi Non-Struktural:** Upaya pengurangan risiko melalui kebijakan, pendidikan, dan pelatihan.
-    *   *Contoh:* Simulasi evakuasi, tata ruang wilayah (larangan bangun di zona merah), dan edukasi masyarakat.
+## A. Definition of Disaster Mitigation
+**Disaster Mitigation** is a series of efforts to reduce disaster risk, whether through physical development or by raising awareness and the ability to face disaster threats.
 
-### B. Contoh Kejadian Bencana & Penanganannya
+**Two Types of Mitigation:**
+1. **Structural Mitigation:** Risk reduction efforts through physical development.
+   - *Examples:* Building flood embankments, earthquake-resistant houses, tsunami shelters, and early warning systems (sirens/eWS).
+2. **Non-Structural Mitigation:** Risk reduction efforts through policy, education, and training.
+   - *Examples:* Evacuation simulations, spatial planning (banning construction in red zones), and public education.
 
-Berikut adalah 2 contoh kasus yang relevan di Indonesia:
+## B. Examples of Disasters & Responses
+Here are 2 relevant case examples in Indonesia:
 
-#### 1. Bencana Gempa Bumi (Contoh: Gempa Cianjur 2022)
-*   **Penyebab:** Aktivitas sesar Cimandiri (pergeseran lempeng tektonik).
-*   **Dampak:** Ratusan rumah runtuh, korban jiwa, dan infrastruktur rusak.
-*   **Penanganan (Respon & Pemulihan):**
-    *   **Tanggap Darurat:** Tim SAR melakukan evakuasi korban tertimbun reruntuhan menggunakan alat berat dan anjing pelacak.
-    *   **Logistik:** Pendirian dapur umum dan tenda pengungsian di lahan yang lebih aman (lapangan terbuka).
-    *   **Mitigasi Jangka Panjang:** Rekonstruksi rumah menggunakan teknologi Rumah Instan Sederhana Sehat (RISH) yang tahan gempa.
+### 1. Earthquake (Example: 2022 Cianjur Earthquake)
+- **Cause:** Cimandiri fault activity (tectonic plate movement).
+- **Impact:** Hundreds of houses collapsed, casualties, and damaged infrastructure.
+- **Response (Response & Recovery):**
+  - **Emergency Response:** SAR teams evacuated victims buried in rubble using heavy equipment and search dogs.
+  - **Logistics:** Setting up public kitchens and refugee tents in safer areas (open fields).
+  - **Long-Term Mitigation:** House reconstruction using earthquake-resistant Rumah Instan Sederhana Sehat (RISH) technology.
 
-#### 2. Bencana Banjir (Contoh: Banjir Jakarta/Semarang)
-*   **Penyebab:** Curah hujan tinggi, drainase buruk, alih fungsi lahan (kurangnya area resapan air), dan pasang air laut (rob).
-*   **Penanganan:**
-    *   **Saat Kejadian:** Evakuasi warga ke titik tinggi, penggunaan perahu karet, dan pompa air.
-    *   **Mitigasi (Pencegahan):** Normalisasi sungai, pembangunan waduk/situ untuk menampung air, dan pembuatan sumur resapan/biopori di rumah warga.
+### 2. Flood (Example: Jakarta/Semarang Floods)
+- **Cause:** High rainfall, poor drainage, land-use change (lack of water absorption areas), and tidal flooding (rob).
+- **Response:**
+  - **During the Event:** Evacuating residents to higher ground, using rubber boats, and water pumps.
+  - **Mitigation (Prevention):** River normalization, building reservoirs/situ to hold water, and building absorption wells/biopori at residents' homes.
+
+## Related
+- [[school]]
+- [[Welcome]]

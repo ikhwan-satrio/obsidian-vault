@@ -259,3 +259,22 @@ TL0WBL4aQ2ONjbJeBTzmAIgr5ASrUwkuxYqVMwkR4/DVw/yjAJjXTizTBgAIAs4AXHmAmMPrAEZoCy/J
 NQw5dED7YiYLQRyAhAfYtWwdRd8ECATedkBURIWdopTydULQRIBjlTYtwAo82LF2KRINXMVdVITICuKOADQqqA+eIMALzO1HsEl8cyI/ALzmAeaQoA84YGOqTwAYCEcNHbfhGTAQAZMCAA==
 ```
 %%
+
+## NixOS Installation Summary
+
+1. Decide on the disk type (MBR/GPT) and boot mode (Legacy BIOS/UEFI).
+2. Adjust the disko module: `disko-efi.nix` for UEFI/GPT, `legacy-table.nix` for Legacy/MBR.
+3. Find the disk ID with `ls -la /dev/disk/by-id`, then write it to `disko.device.disk.main.device`.
+4. Format and mount:
+   ```bash
+   sudo nix run --extra-experimental-features 'nix-command flakes' github:nix-community/disko/latest -- --flake .#nixos-server --mode destroy,format,mount
+   ```
+5. Generate config, install, then reboot:
+   ```bash
+   nixos-generate-config --root /mnt
+   sudo nixos-install --flake .#nixos-server --impure
+   reboot
+   ```
+
+## Related
+- [[Welcome]]

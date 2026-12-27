@@ -1,3 +1,9 @@
+# Poem Title Ideas
+
 - [x] I've been thinking
-- [ ] another's perspective 
-- [ ] different age different wishes
+- [ ] Another's perspective
+- [ ] Different age, different wishes
+
+## Related
+- [[woman]]
+- [[Welcome]]

@@ -1,4 +1,7 @@
 # Debt Tracker
 
 ## Task
-- [X] Telkomsel Kuota darurat | Rp10.000
+- [x] Telkomsel emergency data — Rp10.000
+
+## Related
+- [[Welcome]]

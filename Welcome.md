@@ -1,22 +1,36 @@
-# Welcome to my Vault!
+# Welcome
 
-This is your new space for notes and ideas. Here's a quick overview of what's inside:
+Personal notes: diary, school, tasks, and projects.
 
-- **[[Penna]]**: A detailed project plan for a noteapp
-- **[[Finance app]]**: A detailed project plan for a finance application.
-- **[[debt]]**: A simple to-do list for tracking debts.
-- **[[school]]**: A list of school-related tasks.
+## Diary
+- [[2026-1-30]]
+- [[2026-1-31]]
+- [[2026-2-1]]
+- [[2026-2-2]]
+- [[2026-2-3]]
+- [[2026-2-8]]
+- [[2026-7-4]]
+- [[2026-7-13]]
+- [[2026-11-5]]
 
-Feel free to explore and modify these notes. You can also create new notes and link them together.
+## School
+- [[school]]
+- [[ppkn]]
+- [[eskul]]
+- [[evaluasi]]
+- [[mitigasi-bencana]]
+- [[7 kebiasaan anak ind hebat]]
 
----
+## Tech
+- [[Finance app]]
+- [[Penna]]
+- [[gibterm]]
+- [[myuanggwe go]]
+- [[install nixos]]
 
+## General Task
+- [[debt]]
 
-### Getting Started with Obsidian
-
-If you are new to Obsidian, here are some helpful resources:
-
-- **Make a note of something**: Just start typing! You can create new notes and link them using `[[wikilinks]]`.
-- **Try the Importer**: [The Importer](https://help.obsidian.md/Plugins/Importer) can help you bring your notes from other apps.
- 
-When you're ready, you can delete this note and make the vault your own.
+## For Soul
+- [[woman]]
+- [[ide judul]]

@@ -1,0 +1,5 @@
+# PPKn
+
+## Related
+- [[school]]
+- [[Welcome]]

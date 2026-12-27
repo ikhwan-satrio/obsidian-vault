@@ -1,11 +1,11 @@
 # Finance App
-Aplikasi manajemen keuangan untuk siswa SMK dengan platform Web dan Mobile.
+A personal finance management app for vocational high school (SMK) students, with Web and Mobile platforms.
 
 ---
 ## 🛠️ Tech Stack
 
 ### Backend
-- **Runtime**: Deno / Node.js (pilih salah satu)
+- **Runtime**: Deno / Node.js (pick one)
 - **Framework**: Hono
 - **Language**: TypeScript
 - **Database**: Turso (LibSQL)
@@ -31,37 +31,37 @@ Aplikasi manajemen keuangan untuk siswa SMK dengan platform Web dan Mobile.
 
 ## 🎯 App Ideas & Features
 
-### Option 1: Uang Jajan Harian
-- [ ] Catat pemasukan (uang saku, uang jajan)
-- [ ] Catat pengeluaran harian (kantin, fotokopi, transport)
-- [ ] Kategori pengeluaran custom
-- [ ] Grafik pengeluaran per kategori
-- [ ] Reminder limit pengeluaran
-- [ ] Export laporan (PDF/CSV)
+### Option 1: Daily Pocket Money
+- [ ] Record income (allowance, pocket money)
+- [ ] Record daily expenses (canteen, photocopy, transport)
+- [ ] Custom expense categories
+- [ ] Expense chart per category
+- [ ] Spending limit reminder
+- [ ] Export reports (PDF/CSV)
 
-### Option 2: Tabungan & Target
-- [ ] Set target tabungan
-- [ ] Progress bar target
-- [ ] Kalkulator estimasi waktu
+### Option 2: Savings & Goals
+- [ ] Set a savings target
+- [ ] Target progress bar
+- [ ] Time estimation calculator
 - [ ] Multiple targets
-- [ ] Riwayat tabungan
-- [ ] Notifikasi milestone
+- [ ] Savings history
+- [ ] Milestone notifications
 
-### Option 3: Patungan/Split Bill
-- [ ] Buat grup patungan
-- [ ] Split bill otomatis
-- [ ] Track siapa sudah bayar
-- [ ] Reminder pembayaran
-- [ ] Riwayat patungan per grup
+### Option 3: Split Bill
+- [ ] Create a shared group
+- [ ] Automatic split bill
+- [ ] Track who has paid
+- [ ] Payment reminders
+- [ ] Shared history per group
 - [ ] Export summary
 
-### Option 4: Kas Kelas
-- [ ] Kelola iuran kelas
-- [ ] Dashboard pemasukan/pengeluaran
-- [ ] Laporan bulanan otomatis
-- [ ] Notifikasi iuran
-- [ ] Role: Admin & Member
-- [ ] Approval system untuk pengeluaran
+### Option 4: Class Cash
+- [ ] Manage class dues
+- [ ] Income/expense dashboard
+- [ ] Automatic monthly reports
+- [ ] Dues notifications
+- [ ] Roles: Admin & Member
+- [ ] Approval system for expenses
 
 ---
 
@@ -104,7 +104,7 @@ Aplikasi manajemen keuangan untuk siswa SMK dengan platform Web dan Mobile.
 - is_default (boolean)
 ```
 
-### Targets Table (untuk fitur tabungan)
+### Targets Table (for savings feature)
 
 ```sql
 - id (primary key)
@@ -239,10 +239,10 @@ mobile/
 - [ ] Dashboard summary
 
 ### Phase 3: Additional Features
-- [ ] Grafik/Charts
-- [ ] Export laporan
-- [ ] Notifikasi
-- [ ] Target/Goals (optional)
+- [ ] Charts
+- [ ] Report export
+- [ ] Notifications
+- [ ] Targets/Goals (optional)
 - [ ] Dark mode
 - [ ] Multi-language (optional)
 
@@ -279,7 +279,7 @@ mobile/
 - **Option A**: Deno Deploy (recommended)
   - Pros: Fast, native TS, edge runtime
   - Cons: Check better-auth compatibility
-  
+
 - **Option B**: Vercel Edge
   - Pros: Better-auth guaranteed support
   - Cons: Slightly slower than Deno
@@ -287,18 +287,24 @@ mobile/
 **Decision**: _(to be decided)_
 
 ### App Type Decision
-- **Chosen App**: _(pilih salah satu dari 4 opsi)_
-- **Reasoning**: _(alasan pemilihan)_
+- **Chosen App**: _(pick one of the 4 options)_
+- **Reasoning**: _(reason for the choice)_
 
 ### Additional Notes
-- _(catatan-catatan penting selama development)_
+- _(important notes during development)_
 
 ---
 
 ## 🐛 Known Issues
-- _(track bugs dan issues di sini)_
+- _(track bugs and issues here)_
 
 ---
 
 ## 💡 Future Ideas
-- _(fitur-fitur yang bisa ditambah di masa depan)_
+- _(features that could be added in the future)_
+
+---
+
+## 🔗 Related
+- [[Penna]]
+- [[Welcome]]

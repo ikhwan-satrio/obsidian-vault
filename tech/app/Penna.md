@@ -1,5 +1,7 @@
 # Penna
 
-Aplikasi catatan berbasis markdown
+A markdown-based note-taking app.
 
----
+## Related
+- [[Finance app]]
+- [[Welcome]]
