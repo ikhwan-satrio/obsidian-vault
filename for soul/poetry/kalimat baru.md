@@ -1,0 +1,1 @@
+- conscious: hal hal menyentuh di sekitar
