@@ -1,4 +1,4 @@
-# Poem Title Ideas
+# Article Title Ideas
 
 - [x] I've been thinking
 - [ ] Another's perspective
