@@ -27,10 +27,12 @@ Personal notes: diary, school, tasks, and projects.
 - [[gibterm]]
 - [[myuanggwe go]]
 - [[install nixos]]
-
 ## General Task
 - [[debt]]
 
 ## For Soul
 - [[woman]]
 - [[ide judul]]
+- kebahasaan:
+  - [[indonesia]]
+  - [[inggris]]
