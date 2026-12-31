@@ -36,3 +36,6 @@ Personal notes: diary, school, tasks, and projects.
 - kebahasaan:
   - [[indonesia]]
   - [[inggris]]
+
+## business
+- [[root]]
