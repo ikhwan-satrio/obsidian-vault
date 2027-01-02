@@ -5,8 +5,9 @@
 - [ ] Different age, different wishes
 - [ ] The art of patience and being yourself
 - [ ] Ignorance is peace
-- [ ] Why the Happiest People Are Often the Most Depressed
+- [x] Why the Happiest People Are Often the Most Depressed
 - [ ] Why so hard live with over critis
+- [ ] just let them
 ## Related
 - [[woman]]
 - [[Welcome]]

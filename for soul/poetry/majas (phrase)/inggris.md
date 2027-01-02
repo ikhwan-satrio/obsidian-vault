@@ -27,7 +27,7 @@ Daftar ini mengelompokkan 100 kosakata bahasa Inggris ke dalam 10 kategori berda
 
 ## 2. Words to Upgrade Everyday Conversations
 - [ ] **Fascinating** – Extremely interesting.
-- [ ] **Remarkable** – Worth noticing.
+- [x] **Remarkable** – Worth noticing.
 - [ ] **Exceptional** – Unusually good.
 - [ ] **Impressive** – Makes people admire.
 - [ ] **Genuine** – Real and honest.
